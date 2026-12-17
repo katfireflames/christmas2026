@@ -2,11 +2,67 @@
 <html>
 
 <head>
-    <title>Page Title</title>
+    <title>🎄Merry Christmas🎄</title>
+    <link rel="icon" type="image/gif" href=".\resources\honk.gif">
+    <link rel="stylesheet" href=".\styles\main.css">
 </head>
 
 <body>
-    <h2>Hello World</h2>
+    <div style="text-align: center;">
+        <img src=".\resources\honk.gif" alt="Animated illustration"></img>
+    </div>
+    <div style="text-align: center;">
+        <button id="showBtn"><img id="catemote" src="./resources/giveup.png"></img></button>
+    </div>
+    <audio id="tigerplayer" controls preload="metadata">
+        <source src=".\resources\tiger.mp3" type="audio/mpeg">
+    </audio>
+    <script>
+        document.getElementById("showBtn").addEventListener("click", () => {
+            var audioPlayer = document.getElementById("tigerplayer");
+            if (audioPlayer.paused) {
+                audioPlayer.play();
+                var catim = document.getElementById("catemote");
+                catim.src = "./resources/yay.png";
+                const collection = document.getElementsByClassName("carousel-image");
+                for (let i = 0; i < collection.length; i++) {
+                    collection[i].style.display = "inline-block";
+                    collection[i].height = "900px";
+                }
+            } else {
+                audioPlayer.pause();
+                var catim = document.getElementById("catemote");
+                catim.src = "./resources/giveup.png";
+                const collection = document.getElementsByClassName("carousel-image");
+                for (let i = 0; i < collection.length; i++) {
+                    collection[i].style.display = "none";
+                }
+            }
+        });
+    </script>
+    <div id="carousel">
+        <div id="carousel-track">
+            <img class="carousel-image" height=900px src=".\resources\1.png" alt="1"></img>
+            <img class="carousel-image" height=900px src=".\resources\2.png" alt="2"></img>
+            <img class="carousel-image" height=900px src=".\resources\3.png" alt="3"></img>
+            <img class="carousel-image" height=900px src=".\resources\4.png" alt="4"></img>
+            <img class="carousel-image" height=900px src=".\resources\5.png" alt="5"></img>
+            <img class="carousel-image" height=900px src=".\resources\6.png" alt="6"></img>
+            <img class="carousel-image" height=900px src=".\resources\7.png" alt="7"></img>
+            <img class="carousel-image" height=900px src=".\resources\8.png" alt="8"></img>
+
+
+            <!-- Duplicate images for seamless looping -->
+            <img class="carousel-image" height=900px src=".\resources\1.png" alt="1"></img>
+            <img class="carousel-image" src="./resources/2.png">
+            <img class="carousel-image" src="./resources/3.png">
+            <img class="carousel-image" src="./resources/4.png">
+            <img class="carousel-image" src="./resources/5.png">
+            <img class="carousel-image" src="./resources/6.png">
+            <img class="carousel-image" src="./resources/7.png">
+            <img class="carousel-image" src="./resources/8.png">
+        </div>
+    </div>
 </body>
 
 </html>
