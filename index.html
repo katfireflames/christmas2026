@@ -8,13 +8,20 @@
 </head>
 
 <body>
-    <div style="text-align: center;">
-        <img src=".\resources\honk.gif" alt="Animated illustration"></img>
+    <div class="page-container">
+
+
+        <div class="image-container">
+            <div style="text-align: center;">
+                <img src=".\resources\honk.gif" alt="Animated illustration"></img>
+            </div>
+            <div style="text-align: center;">
+                <button id="showBtn"><img id="catemote" src="./resources/giveup.png"></img></button>
+            </div>
+        </div>
     </div>
-    <div style="text-align: center;">
-        <button id="showBtn"><img id="catemote" src="./resources/giveup.png"></img></button>
-    </div>
-    <audio id="tigerplayer" controls preload="metadata">
+
+    <audio id="tigerplayer" controls preload="metadata" loop>
         <source src=".\resources\tiger.mp3" type="audio/mpeg">
     </audio>
     <script>

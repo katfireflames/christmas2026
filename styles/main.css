@@ -28,3 +28,31 @@
 audio::-webkit-media-controls {
     display: none;
 }
+
+.page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.image-container {
+    position: relative;
+    display: inline-block;
+}
+
+.image-container>img {
+    display: block;
+    width: 100%;
+}
+
+#showBtn {
+    position: absolute;
+    top: 85%;
+    left: 45%;
+    transform: translate(-50%, -50%);
+
+    z-index: 2;
+    padding: 5px 5px;
+    cursor: pointer;
+}
